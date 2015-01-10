@@ -4,7 +4,7 @@ neap is a simple pager that runs in the notification area / systray of your pane
 
 I want it!
 ==========
-Install neap
+[Install neap](https://github.com/vzxwco/neap/wiki/2-Installation)
 
 How can I help out?
 ===================
