@@ -52,4 +52,4 @@ Restart Fluxbox.
 Go to System > Preferences > Sessions. Click on "Add". Type neap in the command textbox. Save and restart Gnome.
 
 <h1>Any Problems?</h1>
-If you encounter any problems, check out the FAQ, use the neap Issue Tracker or send me an email.
+If you encounter any problems, use the [issue tracker](https://github.com/vzxwco/neap/issues) or write an email to <a href="mailto:vzxwco@gmail.com">vzxwco@gmail.com</a>
