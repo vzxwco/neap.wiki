@@ -1,4 +1,4 @@
-* <h4>[Home](https://github.com/vzxwco/neap/wiki/Home)</h4>
-  * <h5>[Installation](https://github.com/vzxwco/neap/wiki/Installation)</h5>
-  * <h5>[Configuration](https://github.com/vzxwco/neap/wiki/Configuration)</h5>
-  * <h5>[People](https://github.com/vzxwco/neap/wiki/People)</h5>
+[Home](https://github.com/vzxwco/neap/wiki/Home)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Installation](https://github.com/vzxwco/neap/wiki/Installation)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Configuration](https://github.com/vzxwco/neap/wiki/Configuration)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[People](https://github.com/vzxwco/neap/wiki/People)
